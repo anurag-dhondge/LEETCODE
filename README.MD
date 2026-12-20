@@ -28,8 +28,18 @@ I use LeetCode to continuously improve my logical thinking, coding efficiency, a
 
 ## 📊 LeetCode Statistics
 
+<h2 align="center">📊 LeetCode Statistics</h2>
+
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/anurag-dhondge?theme=dark&font=Baloo&ext=heatmap&hide=ranking&border=0&radius=12" alt="LeetCode Statistics" />
+  <a href="https://leetcode.com/u/anurag-dhondge/">
+    <img src="https://leetcard.jacoblin.cool/anurag-dhondge?theme=nord&font=Baloo&ext=heatmap&hide=ranking&border=0&radius=12" alt="LeetCode Statistics" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/anurag-dhondge/">
+    <img src="https://img.shields.io/badge/LeetCode-anurag--dhondge-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+  </a>
 </p>
 
 ## 📝 My Solutions
