@@ -29,7 +29,7 @@ I use LeetCode to continuously improve my logical thinking, coding efficiency, a
 ## 📊 LeetCode Statistics
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/anurag-dhondge?theme=dark&font=Baloo&ext=heatmap&hide=ranking" alt="LeetCode Statistics" />
+  <img src="https://leetcard.jacoblin.cool/anurag-dhondge?theme=dark&font=Baloo&ext=heatmap&hide=ranking&border=0&radius=12" alt="LeetCode Statistics" />
 </p>
 
 ## 📝 My Solutions
